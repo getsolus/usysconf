@@ -22,6 +22,7 @@
 static const char *boot_paths[] = {
         "/usr/lib/kernel",
         "/usr/lib64/kernel",
+        "/usr/lib64/kernel/cmdline.d",
         "/usr/lib/goofiboot",
         "/usr/lib/systemd/boot/efi",
         "/usr/lib/shim/",
